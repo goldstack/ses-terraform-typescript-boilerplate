@@ -1142,28 +1142,28 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/template-email-send-cli@npm:0.5.117":
-  version: 0.5.117
-  resolution: "@goldstack/template-email-send-cli@npm:0.5.117"
+"@goldstack/template-email-send-cli@npm:0.5.118":
+  version: 0.5.118
+  resolution: "@goldstack/template-email-send-cli@npm:0.5.118"
   dependencies:
-    "@goldstack/template-email-send": "npm:0.4.117"
+    "@goldstack/template-email-send": "npm:0.4.118"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config": "npm:0.4.56"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     source-map-support: "npm:^0.5.21"
     yargs: "npm:^17"
   bin:
     template: ./bin/template
     template-email-send: ./bin/template
-  checksum: 10/70b4f734cb616e664edb20d3d8e683a7f05ac9e5ff1f3db9600c42fcc318dd4948d1b249b0546d91c3b95063dafbabb3266333f376b2c77a8e139402d16138e2
+  checksum: 10/2aff3013ea411306c8c69d42d8781558c73599e8a02c14e8eb7c7599146169e517a8e893fd7d017c72c0fec3ea30bd6ae501a8fdea7e96e45926a9f24c6dd2cb
   languageName: node
   linkType: hard
 
-"@goldstack/template-email-send@npm:0.4.117":
-  version: 0.4.117
-  resolution: "@goldstack/template-email-send@npm:0.4.117"
+"@goldstack/template-email-send@npm:0.4.118":
+  version: 0.4.118
+  resolution: "@goldstack/template-email-send@npm:0.4.118"
   dependencies:
     "@aws-sdk/client-ses": "npm:^3.1175.0"
     "@aws-sdk/credential-providers": "npm:^3.1175.0"
@@ -1174,11 +1174,11 @@ __metadata:
     "@goldstack/utils-esbuild": "npm:0.5.34"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config-embedded": "npm:0.5.57"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     aws-sdk-client-mock: "npm:^4.1.0"
     uuid: "npm:11"
-  checksum: 10/35cb8a8a492f1c7730d8d6a3ee9ead083fcbe35fbefe59b2514240e68b4fcee409e0995861e1e6d21b2ea79c93408db5e3a3574cce3647c2ac3be14df9b81864
+  checksum: 10/e038702612a799fbd09ded443d7f642f3fa9738e1623c4e4befada7d2cf5bd45923f93be1a811a35a5a27b19c0cf82a8ecb5916907e46b88cd8a643483409946
   languageName: node
   linkType: hard
 
@@ -1281,9 +1281,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/utils-terraform-aws@npm:0.4.111":
-  version: 0.4.111
-  resolution: "@goldstack/utils-terraform-aws@npm:0.4.111"
+"@goldstack/utils-terraform-aws@npm:0.4.112":
+  version: 0.4.112
+  resolution: "@goldstack/utils-terraform-aws@npm:0.4.112"
   dependencies:
     "@aws-sdk/client-dynamodb": "npm:^3.1175.0"
     "@aws-sdk/client-s3": "npm:^3.1175.0"
@@ -1294,14 +1294,14 @@ __metadata:
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-sh": "npm:0.5.52"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-  checksum: 10/3b169879d585e021670453a0a0c180449f3a56ca8f99ef6ad9fa9362bd19c8a8fe24585671944c2a7cb82fe18927458aed093277bbd2a208ef0396aa38d8c370
+    "@goldstack/utils-terraform": "npm:0.4.107"
+  checksum: 10/09c251f2dc74b9a5b962d4adff3c48910f6463e9a0a9255528cd4a459ef76591c0e88cdedb6538dd109573a48c57c7ddc381ccc2109ed79cb61ae660a19d6dc2
   languageName: node
   linkType: hard
 
-"@goldstack/utils-terraform@npm:0.4.106":
-  version: 0.4.106
-  resolution: "@goldstack/utils-terraform@npm:0.4.106"
+"@goldstack/utils-terraform@npm:0.4.107":
+  version: 0.4.107
+  resolution: "@goldstack/utils-terraform@npm:0.4.107"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
@@ -1313,7 +1313,7 @@ __metadata:
     dotenv: "npm:^17.3.1"
     json-stable-stringify: "npm:^1.0.1"
     yargs: "npm:^17"
-  checksum: 10/4c78bd8a6a3d3250cff7c64f3b56b9d209387818226cd971eef98157f08a8930976a0b92f87440396eacc40b62e7d9bca58f5e4d6ba8fc7a0d637b6b073ee6b9
+  checksum: 10/9cccd4227a2956156e1a43a055aa3b2fe11b8d5c4b8d9ea1e03db7c0e00cf9d006574cdb16775d03274b5bde963b160382e65c26cc6ae24d4733aec4ee0460c8
   languageName: node
   linkType: hard
 
@@ -3581,8 +3581,8 @@ __metadata:
   resolution: "email-send-1@workspace:packages/email-send-1"
   dependencies:
     "@aws-sdk/client-ses": "npm:^3.1175.0"
-    "@goldstack/template-email-send": "npm:0.4.117"
-    "@goldstack/template-email-send-cli": "npm:0.5.117"
+    "@goldstack/template-email-send": "npm:0.4.118"
+    "@goldstack/template-email-send-cli": "npm:0.5.118"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
