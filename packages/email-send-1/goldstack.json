@@ -10,10 +10,10 @@
       "awsUser": "goldstack-dev",
       "awsRegion": "us-west-2",
       "configuration": {
-        "domain": "email-send-1798071477157.tests.dev.goldstack.party",
+        "domain": "email-send-1798081746340.tests.dev.goldstack.party",
         "hostedZoneDomain": "dev.goldstack.party"
       },
-      "tfStateKey": "email-send-1-prod-90e4e3a16fcc80478cdb.tfstate"
+      "tfStateKey": "email-send-1-prod-81045edefc42e935edf0.tfstate"
     }
   ]
 }
